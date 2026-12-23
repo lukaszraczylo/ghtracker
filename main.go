@@ -15,6 +15,7 @@ import (
 	"syscall"
 	"time"
 
+	telemetry "github.com/lukaszraczylo/oss-telemetry"
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/collectors"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
@@ -48,6 +49,7 @@ func main() {
 		fmt.Println(version)
 		return
 	}
+	telemetry.Send("ghtracker", version)
 	log := slog.New(slog.NewTextHandler(os.Stderr, nil))
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()

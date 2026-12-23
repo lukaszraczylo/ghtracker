@@ -14,7 +14,8 @@ COPY go.mod go.sum ./
 RUN go mod download
 COPY . .
 COPY --from=ui /app/dist ./dist
-RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /ghtracker .
+ARG VERSION=dev
+RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.version=${VERSION}" -o /ghtracker .
 
 FROM gcr.io/distroless/static-debian12:nonroot
 COPY --from=build /ghtracker /ghtracker
