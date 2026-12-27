@@ -28,6 +28,8 @@
 @source '../node_modules/@perfect-design/ui/dist/components/feedback/tones.js';
 @source '../node_modules/@perfect-design/ui/dist/components/overlays/AlertDialog';
 @source '../node_modules/@perfect-design/ui/dist/components/overlays/Tooltip';
+@source '../node_modules/@perfect-design/ui/dist/components/overlays/Dialog';
+@source '../node_modules/@perfect-design/ui/dist/components/overlays/directionContext.js';
 @source '../node_modules/@perfect-design/ui/dist/components/overlays/overlayTone.js';
 @source '../node_modules/@perfect-design/ui/dist/components/overlays/triggerCheck.js';
 @source '../node_modules/@perfect-design/ui/dist/components/navigation/ThemeToggle';
