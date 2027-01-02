@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/jetbrains-mono':
-        specifier: 6.0.1
-        version: 6.0.1
+        specifier: 6.0.2
+        version: 6.0.2
       '@fontsource-variable/schibsted-grotesk':
-        specifier: 6.0.1
-        version: 6.0.1
+        specifier: 6.0.2
+        version: 6.0.2
       '@fortawesome/free-solid-svg-icons':
         specifier: ^7.3.1
         version: 7.3.1
@@ -154,11 +154,11 @@ packages:
     peerDependencies:
       vue: '>=3.3.0'
 
-  '@fontsource-variable/jetbrains-mono@6.0.1':
-    resolution: {integrity: sha512-pEUszzkFWBr/FrxImOcZTdfCiTFD1iZZzgQUfz78UpTJdCBpvJvixxseHjzBzlwPRW31JtKlJ8xT7jCurnUqOg==}
+  '@fontsource-variable/jetbrains-mono@6.0.2':
+    resolution: {integrity: sha512-ZtMKYw/1Ls+hGmccjoLraPvM+sYCSMZx5A57ULC6aQJ+ppp1QWZGbas/7rz6a9FOJb6f/FvQBf3rKf/N90eWxw==}
 
-  '@fontsource-variable/schibsted-grotesk@6.0.1':
-    resolution: {integrity: sha512-zFRV+tYg8CNX9I22UvAG/RGOj+oeobfH2DeyVcyoDWvsiXXjpPx/hs0glx5LDWc3kAB99RvncrB5gG2yJfv+pw==}
+  '@fontsource-variable/schibsted-grotesk@6.0.2':
+    resolution: {integrity: sha512-5KmO9us4Dx7dEb8pBHOodRlphFLa+ga3XvfWsK7JgPV7FzKcnSv3lshrwUg2Oa/p3mSuEo76ik1bVyijwjYuIg==}
 
   '@fortawesome/fontawesome-common-types@7.3.1':
     resolution: {integrity: sha512-k0C0sdHmZtAo6dRDtd1Z/qcpyHbL0CKsjV8seMY/21xGhY5Wsv0XRmiI/xEEH4y2c9b1+jvgNs/3EqhV27yUEA==}
@@ -1490,9 +1490,9 @@ snapshots:
       '@floating-ui/utils': 0.2.12
       vue: 3.5.48(typescript@6.0.3)
 
-  '@fontsource-variable/jetbrains-mono@6.0.1': {}
+  '@fontsource-variable/jetbrains-mono@6.0.2': {}
 
-  '@fontsource-variable/schibsted-grotesk@6.0.1': {}
+  '@fontsource-variable/schibsted-grotesk@6.0.2': {}
 
   '@fortawesome/fontawesome-common-types@7.3.1': {}
 
